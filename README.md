@@ -95,8 +95,9 @@ A PivotTable summarizes **Sum of Total Est Labor/Rev Cost** with:
 - **Columns:** Revenue Generating
 - **Values:** Sum of Total Est Labor/Rev Cost
 
-![PivotTable](images/pivot_table.png)
-*(Add your PivotTable screenshot here)*
+
+<img width="582" height="925" alt="image" src="https://github.com/user-attachments/assets/606970db-aff9-4af0-a8d8-66605252c908" />
+
 
 ### 5. What-If Model
 
@@ -172,7 +173,7 @@ These scenarios keep the trainer, platform, and fixed costs the same regardless 
 
 ## Chart
 
-![Implicit Cost of Training by Department](images/cost_by_department.png)
+![Implicit Cost of Training by Department](cost_by_department.png)
 
 ## Findings
 
@@ -218,9 +219,9 @@ These scenarios keep the trainer, platform, and fixed costs the same regardless 
 - `README.md`: this file
 - `images/`: PivotTable screenshot and cost chart
 
-## Author - [Your Name]
+## Author - Diane Gordon
 
 This project is part of my data analytics portfolio, showcasing Excel skills for finance and business analyst roles.
 
-- **LinkedIn**: [Add your link]
-- **GitHub**: [Add your link]
+- **LinkedIn**: https://www.linkedin.com/in/diagordon/ 
+- **GitHub**: https://github.com/secretlyblu?tab=repositories
